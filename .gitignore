@@ -1,0 +1,33 @@
+# Local/runtime logs
+engagementlog.csv
+visitlog.csv
+*.log
+
+# Local/private config and secrets
+app/config/config.local.json
+.env
+
+# Dreamweaver sync metadata
+_notes/
+**/_notes/
+
+# Backups
+_backup*/
+*.bak
+
+# Large source media and archives stored outside Git
+content/0511.mp4
+content/Birds at Bell.mp4
+content/Rain Reset.mp4
+content/Squirrel Eating.mp4
+content/Mindfulness 2.mp4
+
+assets/audio/Nature mindfulness .mov
+assets/audio/Nature mindfulness .zip
+assets/images/IMG_6651.mov
+
+blog/Mango_2_1.zip
+assets/source/test.mp3
+
+# General archives and temporary media sources
+*.zip

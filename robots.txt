@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /thank-you.cfm
+Disallow: /download-ebook.cfm
+Disallow: /visitlog.csv
+Disallow: /engagementlog.csv
+Disallow: /app/
+Disallow: /config/
+
+Sitemap: https://mindfulnessptsd.com/sitemap.xml

@@ -1,0 +1,23 @@
+{
+  "siteUrl": "https://mindfulnessptsd.com",
+
+  "stripe": {
+    "enabled": true
+  },
+
+  "mailerlite": {
+    "enabled": true
+  },
+
+  "analytics": {
+    "enabled": true,
+    "googleMeasurementId": "G-4Z20J7P741",
+    "metaPixelId": "1867158127170345"
+  },
+
+  "logging": {
+    "csv": {
+      "enabled": false
+    }
+  }
+}

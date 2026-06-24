@@ -1,0 +1,10 @@
+{
+  "enablePOD": true,
+  "enableAffiliate": true,
+  "enablePhysicalShipping": true,
+  "enableUpsells": true,
+  "enableMembership": true,
+  "enableStripeTax": true,
+  "enableManualTaxFallback": true,
+  "enableRiskEngine": true
+}

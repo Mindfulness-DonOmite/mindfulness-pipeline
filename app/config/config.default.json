@@ -1,0 +1,32 @@
+{
+  "site": {
+    "domain": "mindfulnessptsd.com",
+    "supportEmail": "support@mindfulnessptsd.com",
+    "affiliateDisclosureSnippet": "Some links are affiliate links. If you buy through them, we may earn a commission at no extra cost to you."
+  },
+  "security": {
+    "bcryptCost": 12,
+    "csrf": { "tokenTtlMinutes": 120 },
+    "login": { "maxAttempts": 8, "lockoutMinutes": 20 },
+    "rateLimit": { "windowSeconds": 60, "maxRequests": 120 }
+  },
+  "stripe": {
+    "apiBase": "https://api.stripe.com",
+    "apiVersion": "2026-02-25.clover",
+    "webhookToleranceSeconds": 300
+  },
+  "analytics": {
+    "enabled": false,
+    "googleMeasurementId": "",
+    "metaPixelId": ""
+  },
+  "logging": {
+    "csv": {
+      "enabled": false
+    }
+  },
+  "storage": {
+    "provider": "local",
+    "localPath": "D:\\mindfulnessptsd_assets\\"
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reset Now</title>
+    <link rel="stylesheet" href="reset-app.css">
+    <script src="reset-app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="welcome" aria-labelledby="appTitle">
+        <div class="reset-mark" aria-hidden="true">
+          <span></span>
+        </div>
+        <div>
+          <p class="eyebrow">Mindfulness reset</p>
+          <h1 id="appTitle">Reset Now</h1>
+          <p class="lead">A calm pause for the moment you are in.</p>
+        </div>
+      </section>
+
+      <noscript>
+        <p class="noscript-message">Reset Now needs JavaScript to run. Please enable JavaScript to use the interactive reset timer.</p>
+      </noscript>
+
+      <section class="setup-panel" aria-label="Reset setup">
+        <div class="choice-grid" role="radiogroup" aria-label="Reset type">
+          <button class="choice-card is-selected" type="button" role="radio" data-mode="daily" aria-checked="true" tabindex="0">
+            <span class="choice-title">Daily Reset</span>
+            <span class="choice-note">A ready pause for today.</span>
+          </button>
+          <button class="choice-card" type="button" role="radio" data-mode="choose" aria-checked="false" tabindex="-1">
+            <span class="choice-title">Choose My Reset</span>
+            <span class="choice-note">Match the reset to this moment.</span>
+          </button>
+        </div>
+
+        <div class="custom-options" id="customOptions" hidden>
+          <fieldset>
+            <legend>Choose one category</legend>
+            <div class="category-grid" id="categoryGrid" role="radiogroup" aria-label="Reset category"></div>
+          </fieldset>
+        </div>
+
+        <fieldset class="length-section">
+          <legend>Reset length</legend>
+          <div class="length-grid" id="lengthGrid" role="radiogroup" aria-label="Reset length">
+            <button class="length-button" type="button" role="radio" data-seconds="30" aria-checked="false" tabindex="-1">30 seconds</button>
+            <button class="length-button is-selected" type="button" role="radio" data-seconds="60" aria-checked="true" tabindex="0">1 minute</button>
+            <button class="length-button" type="button" role="radio" data-seconds="180" aria-checked="false" tabindex="-1">3 minutes</button>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="reset-card">
+        <div class="reset-meta">
+          <span class="tag" id="resetCategory"></span>
+          <span class="tag" id="resetDuration"></span>
+        </div>
+        <h2 id="resetTitle"></h2>
+        <ol id="resetSteps"></ol>
+      </section>
+
+      <section class="timer-panel" aria-labelledby="timerHeading">
+        <h2 class="sr-only" id="timerHeading">Reset timer</h2>
+        <div class="timer-ring" id="timerRing">
+          <div class="timer-content">
+            <div class="timer-value" id="timeRemaining">01:00</div>
+            <div class="timer-label" id="timerLabel">Ready</div>
+          </div>
+        </div>
+        <p class="sr-only" id="timerStatus" role="status" aria-live="polite" aria-atomic="true">Timer ready.</p>
+        <p class="timer-message" id="timerMessage" hidden></p>
+
+        <div class="timer-actions">
+          <button class="primary-action" type="button" id="startButton">Start</button>
+          <button class="secondary-action" type="button" id="resetButton">Reset</button>
+        </div>
+
+        <div class="completion-panel" id="completionArea" aria-labelledby="completeMessage" tabindex="-1" hidden>
+          <p class="complete-message" id="completeMessage"></p>
+          <div class="completion-actions">
+            <button class="primary-action" type="button" id="anotherResetButton">Do another reset</button>
+            <button class="secondary-action" type="button" id="saveResetButton">Save this reset</button>
+            <button class="email-button" type="button" id="completionEmailButton">Get More Free Resets</button>
+          </div>
+          <p class="save-message" id="saveMessage" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+          <p class="email-message completion-email-message" id="completionEmailMessage" role="status" aria-live="polite" aria-atomic="true" tabindex="-1" hidden></p>
+          <p class="disclaimer">Reset Now is a support tool, not medical care. If you are in immediate danger or may hurt yourself or someone else, call emergency services. In the U.S., you can call or text 988 for crisis support.</p>
+        </div>
+      </section>
+
+      <section class="email-panel" aria-label="More free resets">
+        <button class="email-button" type="button" id="emailListButton">Get More Free Resets</button>
+        <p class="email-message" id="emailMessage" hidden></p>
+      </section>
+
+      <p class="app-disclaimer">Reset Now is a support tool, not medical care. If you are in immediate danger or may hurt yourself or someone else, call emergency services. In the U.S., you can call or text 988 for crisis support.</p>
+    </main>
+  </body>
+</html>

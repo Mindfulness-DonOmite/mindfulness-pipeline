@@ -1,0 +1,33 @@
+{
+  "siteUrl": "http://localhost",
+  "dsn": "mindfulnessptsd_local",
+
+  "stripe": {
+    "enabled": false,
+    "secretKey": "",
+    "ebookPriceId": ""
+  },
+
+  "mailerlite": {
+    "enabled": false,
+    "apiToken": "",
+    "groupId": ""
+  },
+
+  "analytics": {
+    "enabled": false,
+    "googleMeasurementId": "",
+    "metaPixelId": ""
+  },
+
+  "logging": {
+    "csv": {
+      "enabled": false
+    }
+  },
+
+  "storage": {
+    "provider": "local",
+    "localPath": "C:\\securefiles\\mindfulness\\"
+  }
+}
